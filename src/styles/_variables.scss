@@ -1,0 +1,68 @@
+// ============================================================================
+// STEELOPS WMS — DESIGN TOKENS & VARIABLES (ENTERPRISE LIGHT SAAS)
+// ============================================================================
+
+// Surface & Canvas
+$bg-canvas: #F8FAFC;
+$bg-surface: #FFFFFF;
+$bg-subtle: #F1F5F9;
+$bg-hover: #F8FAFC;
+
+// Borders & Dividers
+$border-color: #E2E8F0;
+$border-strong: #CBD5E1;
+
+// Typography Colors
+$text-primary: #0F172A;
+$text-secondary: #475569;
+$text-muted: #64748B;
+$text-light: #94A3B8;
+
+// Brand & Actions
+$primary-dark: #0F172A;
+$primary-hover: #1E293B;
+$accent-blue: #2563EB;
+$accent-blue-soft: #EFF6FF;
+
+// Semantic Status Palette (Pastels & Foregrounds)
+$success-bg: #DCFCE7;
+$success-text: #15803D;
+$success-border: #BBF7D0;
+
+$warning-bg: #FEF3C7;
+$warning-text: #B45309;
+$warning-border: #FDE68A;
+
+$info-bg: #DBEAFE;
+$info-text: #1D4ED8;
+$info-border: #BFDBFE;
+
+$danger-bg: #FEE2E2;
+$danger-text: #B91C1C;
+$danger-border: #FECACA;
+
+$neutral-bg: #F1F5F9;
+$neutral-text: #475569;
+$neutral-border: #E2E8F0;
+
+// Layout Dimensions
+$sidebar-width-expanded: 240px;
+$sidebar-width-collapsed: 72px;
+$topbar-height: 56px;
+
+// Radii
+$radius-sm: 6px;
+$radius-md: 8px;
+$radius-lg: 12px;
+$radius-xl: 14px;
+$radius-pill: 9999px;
+
+// Shadows (Minimalist Enterprise Light)
+$shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+$shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+$shadow-md: 0 4px 12px rgba(15, 23, 42, 0.07);
+$shadow-lg: 0 12px 28px -4px rgba(15, 23, 42, 0.14);
+
+// Typography Family
+$font-sans: 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;

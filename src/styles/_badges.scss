@@ -1,0 +1,50 @@
+@use 'variables' as *;
+
+// ============================================================================
+// PASTEL ROUNDED STATUS BADGES
+// ============================================================================
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: $radius-pill;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+
+  .badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: currentColor;
+  }
+}
+
+.badge-success {
+  background-color: $success-bg;
+  color: $success-text;
+}
+
+.badge-warning {
+  background-color: $warning-bg;
+  color: $warning-text;
+}
+
+.badge-info {
+  background-color: $info-bg;
+  color: $info-text;
+}
+
+.badge-danger {
+  background-color: $danger-bg;
+  color: $danger-text;
+}
+
+.badge-neutral {
+  background-color: $neutral-bg;
+  color: $neutral-text;
+}
