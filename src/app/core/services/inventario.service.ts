@@ -8,7 +8,7 @@ import { EstadoQa, LoteInventarioResponseDTO } from '../models/steelops.models';
 })
 export class InventarioService {
   private readonly http = inject(HttpClient);
-  private readonly apiUrl = 'http://localhost:8080/api/v1/inventario';
+  private readonly apiUrl = 'https://steelops-backend-xakg.onrender.com/api/v1/inventario';
 
   listarInventario(
     search?: string | null,

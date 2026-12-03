@@ -8,7 +8,7 @@ import { DashboardResumenResponseDTO } from '../models/steelops.models';
 })
 export class DashboardService {
   private readonly http = inject(HttpClient);
-  private readonly apiUrl = 'http://localhost:8080/api/v1/dashboard';
+  private readonly apiUrl = 'https://steelops-backend-xakg.onrender.com/api/v1/dashboard';
 
   private readonly resumenSubject = new BehaviorSubject<DashboardResumenResponseDTO | null>(null);
   readonly resumen$ = this.resumenSubject.asObservable();

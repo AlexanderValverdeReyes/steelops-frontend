@@ -11,7 +11,7 @@ export const authInterceptor: HttpInterceptorFn = (req, next) => {
   const token = authService.getToken();
   let authReq = req;
 
-  if (token && req.url.startsWith('http://localhost:8080/api/v1')) {
+  if (token && req.url.startsWith('https://steelops-backend-xakg.onrender.com/api/v1')) {
     authReq = req.clone({
       setHeaders: {
         Authorization: `Bearer ${token}`

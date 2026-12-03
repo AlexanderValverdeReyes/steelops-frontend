@@ -16,7 +16,7 @@ import { DashboardService } from './dashboard.service';
 export class CorteService {
   private readonly http = inject(HttpClient);
   private readonly dashboardService = inject(DashboardService);
-  private readonly baseUrl = 'http://localhost:8080/api/v1';
+  private readonly baseUrl = 'https://steelops-backend-xakg.onrender.com/api/v1';
 
   ejecutarCorte(request: EjecutarCorteRequestDTO): Observable<RegistroCorteResponseDTO> {
     return this.http.post<RegistroCorteResponseDTO>(`${this.baseUrl}/cortes/ejecutar`, request).pipe(

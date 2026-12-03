@@ -13,7 +13,7 @@ import { DashboardService } from './dashboard.service';
 export class ConfiguracionService {
   private readonly http = inject(HttpClient);
   private readonly dashboardService = inject(DashboardService);
-  private readonly apiUrl = 'http://localhost:8080/api/v1/configuracion';
+  private readonly apiUrl = 'https://steelops-backend-xakg.onrender.com/api/v1/configuracion';
 
   private readonly configSubject = new BehaviorSubject<ConfiguracionResponseDTO>({
     diasAlertaAduana: 3,

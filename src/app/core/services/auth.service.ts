@@ -13,7 +13,7 @@ const STORAGE_USER_KEY = 'steelops_current_user';
 export class AuthService {
   private readonly http = inject(HttpClient);
   private readonly router = inject(Router);
-  private readonly apiUrl = 'http://localhost:8080/api/v1/auth';
+  private readonly apiUrl = 'https://steelops-backend-xakg.onrender.com/api/v1/auth';
 
   private readonly currentUserSubject = new BehaviorSubject<AuthResponseDTO | null>(this.loadStoredUser());
   readonly currentUser$ = this.currentUserSubject.asObservable();

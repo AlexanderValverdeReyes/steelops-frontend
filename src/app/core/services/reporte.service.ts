@@ -8,7 +8,7 @@ import { AuditoriaLogResponseDTO, ReporteMetricasResponseDTO } from '../models/s
 })
 export class ReporteService {
   private readonly http = inject(HttpClient);
-  private readonly apiUrl = 'http://localhost:8080/api/v1/reportes';
+  private readonly apiUrl = 'https://steelops-backend-xakg.onrender.com/api/v1/reportes';
 
   obtenerMetricas(): Observable<ReporteMetricasResponseDTO> {
     return this.http.get<ReporteMetricasResponseDTO>(`${this.apiUrl}/metricas`);
